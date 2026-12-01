@@ -6,10 +6,13 @@ esp32-lora-wireless-led-control/
 ├── README.md
 
 ├── transmitter/
+
 │   └── transmitter.ino
 
 ├── receiver/
+
 │   └── receiver.ino
 
 └── circuit/
+
     └── wiring-diagram.png
