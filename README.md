@@ -4,9 +4,12 @@ A collection of Arduino and ESP32 sketches, module tests, and mini embedded prot
 
 esp32-lora-wireless-led-control/
 ├── README.md
+
 ├── transmitter/
 │   └── transmitter.ino
+
 ├── receiver/
 │   └── receiver.ino
+
 └── circuit/
     └── wiring-diagram.png
