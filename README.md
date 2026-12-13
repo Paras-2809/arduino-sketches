@@ -1,1 +1,15 @@
+# Arduino & ESP32 Sketches
 
+A collection of Arduino and ESP32 sketches, module tests, and mini embedded prototypes updated regularly.
+
+## Projects & Tasks Index
+
+| # | Project Folder | Hardware Used | Description |
+| :--- | :--- | :--- | :--- |
+| 01 | [01-esp32-lora-led-control](./01-esp32-lora-led-control) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | Wireless push-button transmitter to toggle an LED on the receiver |
+| 02 | [02-esp32-lora-heartbeat-rssi](./02-esp32-lora-heartbeat-rssi) | 2x ESP32, 2x Ra-02 LoRa | Periodic heartbeat packet sender with RSSI and SNR signal monitor |
+
+## How to Use
+
+1. Click any project folder in the table above to view its wiring diagram/pinout and instructions.
+2. Open the `.ino` sketch inside the Arduino IDE, select your board and COM port, and upload.
