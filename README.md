@@ -8,7 +8,7 @@ A collection of Arduino and ESP32 sketches, module tests, and mini embedded prot
 | :--- | :--- | :--- | :--- |
 | 01 | [01-esp32-lora-led-control](./01-esp32-lora-led-control) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | Wireless push-button transmitter to toggle an LED on the receiver |
 | 02 | [02-esp32-lora-heartbeat-rssi](./02-esp32-lora-heartbeat-rssi) | 2x ESP32, 2x Ra-02 LoRa | Periodic heartbeat packet sender with RSSI and SNR signal monitor |
-
+| 03 | [03-esp32-lora-two-way-ack](./03-esp32-lora-two-way-ack) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | Two-way LoRa LED toggle with ACK confirmation, round-trip time, and timeout check |
 ## How to Use
 
 1. Click any project folder in the table above to view its wiring diagram/pinout and instructions.
