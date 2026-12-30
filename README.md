@@ -10,6 +10,7 @@ A collection of Arduino and ESP32 sketches, module tests, and mini embedded prot
 | 02 | [02-esp32-lora-heartbeat-rssi](./02-esp32-lora-heartbeat-rssi) | 2x ESP32, 2x Ra-02 LoRa | Periodic heartbeat packet sender with RSSI and SNR signal monitor |
 | 03 | [03-esp32-lora-two-way-ack](./03-esp32-lora-two-way-ack) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | Two-way LoRa LED toggle with ACK confirmation, round-trip time, and timeout check |
 | 04 | [04-esp32-lora-wifi-gateway](./04-esp32-lora-wifi-gateway) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | LoRa-to-Wi-Fi gateway hosting a live web dashboard for remote telemetry, RSSI/SNR, and LED control |
+| 05 | [05-esp32-lora-secure-network](./05-esp32-lora-secure-network) | 2x ESP32, 2x Ra-02 LoRa, Button, LED | Addressed LoRa communication with private SyncWord, hardware CRC, and rolling keyed packet signature |
 ## How to Use
 
 1. Click any project folder in the table above to view its wiring diagram/pinout and instructions.
